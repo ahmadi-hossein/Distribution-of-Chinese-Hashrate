@@ -1,5 +1,20 @@
 # Distribution of Chinese Hashrate
 
+## Citation
+
+Please cite this work if you use it.
+
+```bibtex
+@misc{ahmadi2024distributionofchinesehashrate,
+  author = {Hossein Ahmadi},
+  title = {Distribution of Chinese Hashrate},
+  year = {2024},
+  url = {https://github.com/ahmadi-hossein/Distribution-of-Chinese-Hashrate}
+}
+```
+
+This project is released under the MIT License. See the LICENSE file in this repository.
+
 This notebook looks at how the share of Chinese Bitcoin hashrate was distributed across provinces over time, then turns that table into a small classification exercise. The descriptive part is the stronger part. The classification part needs careful reading, and this README explains why.
 
 ## Data
@@ -38,3 +53,13 @@ The grouped dataset is tiny, the split is random rather than by time, and provin
 ## Why the other models did not win, and what was not compared
 
 On this one split, the models at 0.89 missed one test row and the model at 0.67 missed three, while AdaBoost and a few others missed none. With 9 rows, that difference is too small to rank algorithms. It would be misleading to say the others failed. What was not compared: repeated splits, cross validation results reported per model in a single table, a time based split, a simple baseline such as always predicting the majority class, and a regression version that predicts the share itself instead of a binary label. Until those are run, the fair conclusion is that the descriptive charts are informative and the classifier ranking is not settled.
+
+## Sources
+
+Data: the province level table of Chinese Bitcoin hashrate share described above, with 206 rows covering 2020 into 2021. No external data source is named in this repository, so none is claimed here.
+
+Methods named in the notebook: logistic regression, nearest neighbours, decision tree, random forest, gradient boosting, AdaBoost, XGBoost, support vector machine, Gaussian naive Bayes and a voting classifier.
+
+## Licence
+
+MIT License, copyright 2024 Hossein Ahmadi. See the LICENSE file for the full text.
